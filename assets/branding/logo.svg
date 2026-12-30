@@ -1,16 +1,13 @@
-<?xml version="1.0" encoding="UTF-8"?>
-<svg xmlns="http://www.w3.org/2000/svg"
-     viewBox="220 260 900 800"
-     role="img"
-     aria-labelledby="title desc">
-  <title id="title">Flint</title>
-  <desc id="desc">A minimalist geometric F monogram in graphite and ember orange.</desc>
+<!--?xml version="1.0" encoding="UTF-8"?-->
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="220 260 900 800" role="img" aria-labelledby="title desc">
 
-  <g fill="#0F1114">
-    <path d="M975 501H543L350 697V1017L518 854V623H851Z"/>
-    <path d="M278 686L530 439H943L1066 318H488L278 529Z"/>
+  <title id="title">Flint</title>
+  <desc id="desc">A minimalist geometric F monogram in silver and ember orange.</desc>
+
+  <g fill="#E8EAED">
+    <path d="M975 501H543L350 697V1017L518 854V623H851Z"></path>
+    <path d="M278 686L530 439H943L1066 318H488L278 529Z"></path>
   </g>
 
-  <path fill="#FD670C"
-        d="M546 844L641 753H794L887 661H613L546 727Z"/>
+  <path fill="#FD670C" d="M546 844L641 753H794L887 661H613L546 727Z"></path>
 </svg>
