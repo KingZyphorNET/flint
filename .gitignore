@@ -1,0 +1,42 @@
+# Rust build output
+/target/
+**/target/
+
+# Flint compiler output
+/build/
+/dist/
+/out/
+
+# Generated binaries
+*.exe
+*.dll
+*.so
+*.dylib
+*.o
+*.obj
+*.a
+*.lib
+
+# Debug and profiling output
+*.profraw
+*.profdata
+*.dSYM/
+core
+core.*
+
+# IDE and editor files
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# Operating system files
+.DS_Store
+Thumbs.db
+Desktop.ini
+
+# Temporary files
+*.tmp
+*.temp
+*.bak

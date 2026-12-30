@@ -1,0 +1,20 @@
+[workspace]
+resolver = "3"
+members = [
+    "crates/source",
+    "crates/diagnostics",
+    "crates/lexer",
+    "crates/ast",
+    "crates/parser",
+    "crates/semantic",
+    "crates/typechecker",
+    "crates/ir",
+    "crates/optimizer",
+    "crates/codegen",
+    "crates/driver",
+]
+
+[workspace.package]
+version = "0.1.0"
+edition = "2024"
+rust-version = "1.85"
