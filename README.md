@@ -73,25 +73,6 @@ Flint is in its foundational compiler-development phase.
 | Code generation | Not implemented | LLVM is the intended initial backend; not integrated |
 | End-to-end `.flint` compilation | Not available | No working compiler pipeline yet |
 
-### Current validation
-
-The four implemented crates have **60 passing unit tests** in total.
-
-| Crate | Unit tests |
-|---|---:|
-| `flint-source` | 9 passed |
-| `flint-diagnostics` | 10 passed |
-| `flint-lexer` | 28 passed |
-| `flint-ast` | 13 passed |
-| **Total** | **60 passed** |
-
-The following Rust workspace checks have also passed:
-
-- `cargo check --workspace`
-- `cargo clippy --workspace --all-targets -- -D warnings`
-- `cargo fmt --all -- --check`
-
-These results validate the Rust compiler workspace and the implemented crate tests. They do **not** mean that Flint source programs can be compiled.
 
 ## Compiler
 
