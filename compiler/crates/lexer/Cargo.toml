@@ -1,5 +1,10 @@
+
 [package]
 name = "flint-lexer"
 version.workspace = true
 edition.workspace = true
 rust-version.workspace = true
+
+[dependencies]
+flint-source = { path = "../source" }
+flint-diagnostics = { path = "../diagnostics" }

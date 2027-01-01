@@ -9,6 +9,9 @@ version = "0.1.0"
 [[package]]
 name = "flint-ast"
 version = "0.1.0"
+dependencies = [
+ "flint-source",
+]
 
 [[package]]
 name = "flint-codegen"
@@ -17,6 +20,9 @@ version = "0.1.0"
 [[package]]
 name = "flint-diagnostics"
 version = "0.1.0"
+dependencies = [
+ "flint-source",
+]
 
 [[package]]
 name = "flint-ir"
@@ -25,6 +31,10 @@ version = "0.1.0"
 [[package]]
 name = "flint-lexer"
 version = "0.1.0"
+dependencies = [
+ "flint-diagnostics",
+ "flint-source",
+]
 
 [[package]]
 name = "flint-optimizer"
